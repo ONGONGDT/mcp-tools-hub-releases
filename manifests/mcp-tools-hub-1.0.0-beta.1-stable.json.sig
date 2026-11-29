@@ -1,1 +1,1 @@
-{"doc_type":"package-manifest","format":"mth-sig/1","signatures":[{"alg":"ed25519","key_id":"ebe4888da340a6622d8f24a74aa878978568cf6db9a83c024dc16645cc654d90","sig":"RS0X8rL0dC3w6_f6Wy-cE6uKqyte-a92Y8II7aSdh-MpPLYA_ZQYPtCcaJrmLooOi-hWHfN3LdS9QUkusH-ADg"}]}
+{"doc_type":"package-manifest","format":"mth-sig/1","signatures":[{"alg":"ed25519","key_id":"ebe4888da340a6622d8f24a74aa878978568cf6db9a83c024dc16645cc654d90","sig":"Z8n3wQKcqmf3NXZw1O07Is2Poeqmh22mzOqtJ0Zg3KLOsRmMB0pyGYQXlROmVw1lF8ngiLWEaJgzPz3ZuQZAAw"}]}
