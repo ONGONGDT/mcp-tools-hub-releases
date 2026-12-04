@@ -1,0 +1,1 @@
+{"doc_type":"package-manifest","format":"mth-sig/1","signatures":[{"alg":"ed25519","key_id":"ebe4888da340a6622d8f24a74aa878978568cf6db9a83c024dc16645cc654d90","sig":"14G1mlcej_R3vc_N_UyLoLgCs5LmiS3F8Q_8_COOO063Houbpwvpl6cO6TvdngB2mIaSkSTW9qfmV_H3lv0uAQ"}]}
