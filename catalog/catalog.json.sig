@@ -1,1 +1,1 @@
-{"doc_type":"catalog","format":"mth-sig/1","signatures":[{"alg":"ed25519","key_id":"cf4eaeba9fbb9b575f767f2fc2e8e5b13e29f01056dcc5693e68df8f1ccd5db5","sig":"RenWrJ86Meg8CxvJCYRy0lX2Kf_kuAjfgTEhMGRlQ4muE1G-8Y6vst0_80bM6G6rKPmWQwEgovOb51YD0SMTBA"}]}
+{"doc_type":"catalog","format":"mth-sig/1","signatures":[{"alg":"ed25519","key_id":"cf4eaeba9fbb9b575f767f2fc2e8e5b13e29f01056dcc5693e68df8f1ccd5db5","sig":"4Fe6rMgosBOdSgumpEd48ymrxs2rCajJdMKoI6OOEY7XgjrhmmxSk7RQFLqKQ96GKkiezT1jPLzYzv2jsINRCg"}]}
